@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You — TERKO WEBS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html, body {
+            height: 100%;
+            font-family: 'DM Sans', sans-serif;
+            background: #0a0a0a;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 2rem;
+        }
+
+        /* Background grid */
+        body::before {
+            content: '';
+            position: fixed; inset: 0;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.022) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.022) 1px, transparent 1px);
+            background-size: 80px 80px;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        /* Radial glow */
+        body::after {
+            content: '';
+            position: fixed; inset: 0;
+            background: radial-gradient(ellipse at center, rgba(255,255,255,0.035) 0%, transparent 65%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .card {
+            position: relative;
+            z-index: 1;
+            background: #111;
+            border: 1px solid rgba(255,255,255,0.09);
+            padding: 4rem 3rem;
+            max-width: 540px;
+            width: 100%;
+            text-align: center;
+            animation: scaleIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+
+        @keyframes scaleIn {
+            from { opacity: 0; transform: scale(0.92) translateY(20px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+
+        .check-wrap {
+            width: 64px;
+            height: 64px;
+            border: 1px solid rgba(255,255,255,0.18);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 2.5rem;
+            animation: fadeIn 0.6s ease 0.3s both;
+        }
+
+        .check-wrap svg {
+            width: 28px; height: 28px;
+            stroke: white;
+            stroke-width: 2;
+            fill: none;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            stroke-dasharray: 40;
+            stroke-dashoffset: 40;
+            animation: drawCheck 0.5s ease 0.6s forwards;
+        }
+
+        @keyframes drawCheck {
+            to { stroke-dashoffset: 0; }
+        }
+
+        h1 {
+            font-family: 'Syne', sans-serif;
+            font-size: 2.8rem;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 1rem;
+            letter-spacing: -1px;
+            animation: fadeInUp 0.6s ease 0.4s both;
+        }
+
+        .subtitle {
+            font-size: 0.92rem;
+            color: rgba(255,255,255,0.38);
+            line-height: 1.8;
+            font-weight: 300;
+            margin-bottom: 2rem;
+            animation: fadeInUp 0.6s ease 0.5s both;
+        }
+
+        .note {
+            border: 1px solid rgba(255,255,255,0.07);
+            border-left: 2px solid rgba(255,255,255,0.3);
+            padding: 1.4rem 1.6rem;
+            margin: 0 0 2rem;
+            text-align: left;
+            font-size: 0.83rem;
+            color: rgba(255,255,255,0.42);
+            line-height: 1.8;
+            font-weight: 300;
+            animation: fadeInUp 0.6s ease 0.55s both;
+        }
+
+        .note strong {
+            color: rgba(255,255,255,0.75);
+            font-weight: 600;
+        }
+
+        .bottom-text {
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.28);
+            line-height: 1.8;
+            font-weight: 300;
+            margin-bottom: 2.5rem;
+            animation: fadeInUp 0.6s ease 0.6s both;
+        }
+
+        .btn {
+            display: inline-block;
+            background: white;
+            color: #0a0a0a;
+            padding: 1rem 2.8rem;
+            text-decoration: none;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s;
+            animation: fadeInUp 0.6s ease 0.65s both;
+        }
+
+        .btn:hover {
+            background: rgba(255,255,255,0.85);
+            transform: translateY(-2px);
+        }
+
+        .brand {
+            margin-top: 3rem;
+            font-family: 'Syne', sans-serif;
+            font-size: 0.65rem;
+            font-weight: 800;
+            letter-spacing: 5px;
+            color: rgba(255,255,255,0.1);
+            animation: fadeIn 1s ease 1s both;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(16px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @media (max-width: 600px) {
+            .card { padding: 3rem 1.8rem; }
+            h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="check-wrap">
+            <svg viewBox="0 0 24 24"><path d="M4 13l5 5L20 7"/></svg>
+        </div>
+        <h1>Thank You!</h1>
+        <p class="subtitle">Your inquiry has been successfully submitted.</p>
+        <div class="note">
+            <strong>We've received your message!</strong> Our team will review your inquiry and get back to you within 24–48 hours.
+        </div>
+        <p class="bottom-text">We appreciate your interest in TERKO WEBS and look forward to discussing your project with you soon.</p>
+        <a href="index.html" class="btn">Return to Home</a>
+        <div class="brand">TERKO WEBS</div>
+    </div>
+</body>
+</html>
